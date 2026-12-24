@@ -300,4 +300,25 @@
     "source": "Manual curation from public product information"
   }
 ]
-
+  },
+  {
+    "name": "Gamma",
+    "description": "AI-powered platform for creating presentations, documents, and visual content.",
+    "category": "AI Productivity",
+    "task": "AI presentation creation",
+    "official_url": "https://gamma.app",
+    "source_url": "https://gamma.app",
+    "pricing": "Unknown",
+    "open_source": false,
+    "logo": "",
+    "tags": [
+      "Presentations",
+      "Slides",
+      "Documents",
+      "AI Design"
+    ],
+    "date_added": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "source": "Official website"
+  }
+]
